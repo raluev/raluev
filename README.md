@@ -53,10 +53,10 @@ const raluev = {
 
 ### `> activity`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raluev&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=F24E1E&icon_color=F24E1E&text_color=dddddd&ring_color=F24E1E" />
-<img width="49%" src="https://streak-stats.demolab.com?user=raluev&hide_border=true&background=0d0d0d&ring=F24E1E&fire=F24E1E&currStreakLabel=F24E1E&sideLabels=dddddd&currStreakNum=ffffff&sideNums=ffffff&dates=777777&stroke=2a2a2a" />
+<img width="100%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raluev&bg_color=0d0d0d&color=dddddd&line=F24E1E&point=ffffff&area=true&area_color=F24E1E&hide_border=true&custom_title=Contribution%20Flow" />
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+<img width="49%" src="https://streak-stats.demolab.com?user=raluev&hide_border=true&background=0d0d0d&ring=F24E1E&fire=F24E1E&currStreakLabel=F24E1E&sideLabels=dddddd&currStreakNum=ffffff&sideNums=ffffff&dates=777777&stroke=2a2a2a" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raluev/raluev/output/github-snake-dark.svg" />
